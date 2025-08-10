@@ -1,0 +1,28 @@
+C:\Users\makab\Documents\PROYECTOS C#\menu calculadora\bin\Debug\net9.0\menu.exe
+C:\Users\makab\Documents\PROYECTOS C#\menu calculadora\bin\Debug\net9.0\menu.deps.json
+C:\Users\makab\Documents\PROYECTOS C#\menu calculadora\bin\Debug\net9.0\menu.runtimeconfig.json
+C:\Users\makab\Documents\PROYECTOS C#\menu calculadora\bin\Debug\net9.0\menu.dll
+C:\Users\makab\Documents\PROYECTOS C#\menu calculadora\bin\Debug\net9.0\menu.pdb
+C:\Users\makab\Documents\PROYECTOS C#\menu calculadora\obj\Debug\net9.0\menu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\makab\Documents\PROYECTOS C#\menu calculadora\obj\Debug\net9.0\menu.AssemblyInfoInputs.cache
+C:\Users\makab\Documents\PROYECTOS C#\menu calculadora\obj\Debug\net9.0\menu.AssemblyInfo.cs
+C:\Users\makab\Documents\PROYECTOS C#\menu calculadora\obj\Debug\net9.0\menu.csproj.CoreCompileInputs.cache
+C:\Users\makab\Documents\PROYECTOS C#\menu calculadora\obj\Debug\net9.0\menu.dll
+C:\Users\makab\Documents\PROYECTOS C#\menu calculadora\obj\Debug\net9.0\refint\menu.dll
+C:\Users\makab\Documents\PROYECTOS C#\menu calculadora\obj\Debug\net9.0\menu.pdb
+C:\Users\makab\Documents\PROYECTOS C#\menu calculadora\obj\Debug\net9.0\menu.genruntimeconfig.cache
+C:\Users\makab\Documents\PROYECTOS C#\menu calculadora\obj\Debug\net9.0\ref\menu.dll
+C:\Users\makab\Documents\PROYECTOS C#\calculadora\bin\Debug\net9.0\menu.exe
+C:\Users\makab\Documents\PROYECTOS C#\calculadora\bin\Debug\net9.0\menu.deps.json
+C:\Users\makab\Documents\PROYECTOS C#\calculadora\bin\Debug\net9.0\menu.runtimeconfig.json
+C:\Users\makab\Documents\PROYECTOS C#\calculadora\bin\Debug\net9.0\menu.dll
+C:\Users\makab\Documents\PROYECTOS C#\calculadora\bin\Debug\net9.0\menu.pdb
+C:\Users\makab\Documents\PROYECTOS C#\calculadora\obj\Debug\net9.0\menu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\makab\Documents\PROYECTOS C#\calculadora\obj\Debug\net9.0\menu.AssemblyInfoInputs.cache
+C:\Users\makab\Documents\PROYECTOS C#\calculadora\obj\Debug\net9.0\menu.AssemblyInfo.cs
+C:\Users\makab\Documents\PROYECTOS C#\calculadora\obj\Debug\net9.0\menu.csproj.CoreCompileInputs.cache
+C:\Users\makab\Documents\PROYECTOS C#\calculadora\obj\Debug\net9.0\menu.dll
+C:\Users\makab\Documents\PROYECTOS C#\calculadora\obj\Debug\net9.0\refint\menu.dll
+C:\Users\makab\Documents\PROYECTOS C#\calculadora\obj\Debug\net9.0\menu.pdb
+C:\Users\makab\Documents\PROYECTOS C#\calculadora\obj\Debug\net9.0\menu.genruntimeconfig.cache
+C:\Users\makab\Documents\PROYECTOS C#\calculadora\obj\Debug\net9.0\ref\menu.dll

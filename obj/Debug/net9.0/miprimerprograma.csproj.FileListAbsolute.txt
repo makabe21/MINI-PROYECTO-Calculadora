@@ -1,0 +1,14 @@
+C:\Users\makab\Documents\PROYECTOS C#\miprimerprograma\bin\Debug\net9.0\miprimerprograma.exe
+C:\Users\makab\Documents\PROYECTOS C#\miprimerprograma\bin\Debug\net9.0\miprimerprograma.deps.json
+C:\Users\makab\Documents\PROYECTOS C#\miprimerprograma\bin\Debug\net9.0\miprimerprograma.runtimeconfig.json
+C:\Users\makab\Documents\PROYECTOS C#\miprimerprograma\bin\Debug\net9.0\miprimerprograma.dll
+C:\Users\makab\Documents\PROYECTOS C#\miprimerprograma\bin\Debug\net9.0\miprimerprograma.pdb
+C:\Users\makab\Documents\PROYECTOS C#\miprimerprograma\obj\Debug\net9.0\miprimerprograma.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\makab\Documents\PROYECTOS C#\miprimerprograma\obj\Debug\net9.0\miprimerprograma.AssemblyInfoInputs.cache
+C:\Users\makab\Documents\PROYECTOS C#\miprimerprograma\obj\Debug\net9.0\miprimerprograma.AssemblyInfo.cs
+C:\Users\makab\Documents\PROYECTOS C#\miprimerprograma\obj\Debug\net9.0\miprimerprograma.csproj.CoreCompileInputs.cache
+C:\Users\makab\Documents\PROYECTOS C#\miprimerprograma\obj\Debug\net9.0\miprimerprograma.dll
+C:\Users\makab\Documents\PROYECTOS C#\miprimerprograma\obj\Debug\net9.0\refint\miprimerprograma.dll
+C:\Users\makab\Documents\PROYECTOS C#\miprimerprograma\obj\Debug\net9.0\miprimerprograma.pdb
+C:\Users\makab\Documents\PROYECTOS C#\miprimerprograma\obj\Debug\net9.0\miprimerprograma.genruntimeconfig.cache
+C:\Users\makab\Documents\PROYECTOS C#\miprimerprograma\obj\Debug\net9.0\ref\miprimerprograma.dll
